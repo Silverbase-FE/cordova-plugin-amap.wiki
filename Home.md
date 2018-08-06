@@ -1,6 +1,6 @@
 Welcome to the cordova-plugin-amap wiki!
 
-## 2018-08-01 uddate V2.0.1
+## 2018-08-01 update V2.0.1
 * Update the lastest Android SDK.
 * Fix all bugs in issues.
 * Improve Android plugin positioning efficiency.
