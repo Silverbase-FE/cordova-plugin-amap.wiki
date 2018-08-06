@@ -8,4 +8,4 @@ Welcome to the cordova-plugin-amap wiki!
 
 ### NEED TODO NEXT
 * Update iOS SDK.
-* Solve IOS permissions issues.
+* Solve iOS permissions issues.
